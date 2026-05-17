@@ -1,0 +1,6 @@
+{
+  "name": "Inuwag",
+  "description": "A cute romantic proposal experience with a playful unclickable 'No' button and a personalized memory gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
